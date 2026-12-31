@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Happy New Year 🎆</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600;1,700&family=Great+Vibes&family=Cinzel:wght@600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html{background:#07061a}
+body{margin:0;min-height:100dvh;color:#fff;font-family:"Playfair Display",Georgia,serif;background:#0d0720;overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+.wrap{width:min(100%,480px);margin:0 auto;position:relative;z-index:1}
+.screen{display:none;animation:appear .7s ease}.screen.active{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.first{position:relative;min-height:100dvh;padding:calc(30px + env(safe-area-inset-top,0px)) 18px calc(20px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;overflow:hidden;background:#1b0a2e}
+.amb{position:absolute;inset:-40px;background:var(--img) center/cover;filter:blur(34px) saturate(1.3) brightness(.55);z-index:0}
+.first>*{position:relative;z-index:1}.first>.amb{position:absolute}
+@media(min-width:520px){.first{min-height:min(860px,96dvh)}}
+.bubble{margin-top:6px;text-align:center;font-style:italic;font-size:clamp(19px,5.4vw,23px);line-height:1.35;padding:14px 16px;border-radius:26px;background:#3a0b3acc;border:1.5px solid #ff7ac8;box-shadow:0 0 22px #ff4fa099,inset 0 0 18px #ff4fa044;text-shadow:0 0 10px #ff7ac8aa}
+.stage{flex:1;margin-bottom:14px;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:14px 0}
+.hero{width:100%;aspect-ratio:var(--ar);background:var(--img) center/cover;border-radius:26px;border:1.5px solid #ffa0d4;box-shadow:0 0 34px #ff4fa0aa,0 12px 40px #0008}
+.cap{text-align:center;font:600 22px/1.3 "Dancing Script",cursive;color:#ffe3ef;text-shadow:0 2px 14px #000a;padding:0 6px}
+.player{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:18px;background:#1d0a26cc;border:1px solid #ffffff3a;box-shadow:0 6px 24px #0007;margin-bottom:14px;font-family:Arial}
+.mi{font-size:20px;color:#ffd0e6}.player b{flex:1;min-width:0;font:600 18px "Dancing Script",cursive;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pb{border:0;background:none;color:#fff;font-size:15px;width:30px;height:30px;cursor:pointer;padding:0}
+.eq{display:inline-flex;gap:3px;align-items:flex-end;height:16px}.eq i{width:3px;background:#ff8cc4;border-radius:2px;animation:eq .9s ease-in-out infinite}.eq i:nth-child(2){animation-delay:.2s}.eq i:nth-child(3){animation-delay:.45s}.eq i:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:4px}50%{height:16px}}.paused .eq i{animation-play-state:paused}
+.btn{display:block;margin:0 auto;width:min(78%,300px);border:1.5px solid #ffd0e6;border-radius:30px;padding:14px;background:linear-gradient(180deg,#ff9cc8,#ff6aa6);color:#4a0f2e;font:700 18px "Playfair Display",Georgia,serif;box-shadow:0 0 24px #ff65a8aa,0 8px 22px #0006;cursor:pointer;line-height:1.3}.btn:active{transform:scale(.98)}
+.btn.dark{background:#2a0a33dd;color:#ffd0e6;border-color:#ff7ac8;width:min(88%,340px);font-size:16px}
+.btn.hot{background:linear-gradient(90deg,#ff2f7d,#ff5fa2);color:#fff;border-color:#ffb3d4;margin-top:20px}
+.lt{position:relative;padding:30px 16px 34px;background:linear-gradient(#0d0720,transparent 8%),var(--lbg) center/cover;overflow:hidden}
+.lt:before{content:"";position:absolute;inset:0;background:#2a0a3a99;backdrop-filter:blur(10px)}.lt>*{position:relative}
+.pw{position:relative;margin:26px 4px 0}
+.paper{background:linear-gradient(170deg,#fff6f0,#ffdbe3);color:#7a1f40;padding:34px 20px 30px;text-align:center;box-shadow:0 14px 40px #000a;clip-path:polygon(0 2%,5% 0,12% 1.5%,20% 0,30% 1.5%,40% 0,52% 1.5%,63% 0,74% 1.5%,86% 0,95% 1.5%,100% 0,99% 25%,100% 50%,99% 75%,100% 100%,92% 98.5%,80% 100%,68% 98.5%,55% 100%,42% 98.5%,30% 100%,18% 98.5%,8% 100%,0 98%,1% 70%,0 45%,1% 20%)}
+.paper h2{margin:0;font:600 30px "Dancing Script",cursive;color:#c8123f}.flo{color:#d9476f;font-size:13px;letter-spacing:2px;margin:6px 0 12px}
+.ltxt{font:15.5px/1.6 Georgia,serif}.ltxt b{font-weight:700}
+.bow{position:absolute;top:-30px;left:-16px;font-size:64px;transform:rotate(-16deg);z-index:2;filter:drop-shadow(0 4px 6px #0007)}
+.env{position:absolute;right:-8px;bottom:-22px;font-size:48px;z-index:2;filter:drop-shadow(0 4px 6px #0007);transform:rotate(8deg)}
+.deco{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px;align-items:center}.deco img{width:100%;border-radius:20px;border:1.5px solid #ff9ccc;box-shadow:0 0 24px #ff4fa088}
+.dots{position:fixed;top:calc(10px + env(safe-area-inset-top,0px));left:0;right:0;display:flex;justify-content:center;gap:7px;z-index:5;pointer-events:none}
+.dots b{width:7px;height:7px;border-radius:50%;background:#ffffff44;transition:.4s}.dots b.on{background:#fff;width:22px;border-radius:5px;box-shadow:0 0 10px #fff}
+#start{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;background:linear-gradient(165deg,#1c0b36,#7d1c55);overflow:hidden}
+#start .ring{width:170px;height:170px;display:grid;place-items:center;font-size:80px;border-radius:50%;border:1px solid #ffffff55;background:#ffffff14;box-shadow:0 0 60px #ff4f9a;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+#start p{font:600 36px/1.2 "Dancing Script",cursive;margin:28px 0 8px}#start small{font:14px Arial;color:#ffffffaa;margin-bottom:26px}#start .btn{width:min(80%,320px)}
+.bg{position:fixed;bottom:-40px;z-index:0;pointer-events:none;opacity:.3;animation:rise linear infinite}@keyframes rise{to{transform:translateY(-115vh) rotate(25deg);opacity:0}}
+.petal{position:fixed;top:-30px;z-index:6;pointer-events:none;animation:fall linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+
+.first.ny .amb{background:radial-gradient(circle at 50% 30%,#4a1b7a,#0a0620 70%);filter:none}
+.hero.fw{position:relative;overflow:hidden;background:#0a0620;aspect-ratio:397/296}
+.fw canvas{position:absolute;inset:0;width:100%;height:100%}
+.neon{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font:600 46px/1.05 "Dancing Script",cursive;color:#ffe3f1;text-shadow:0 0 6px #fff,0 0 16px #ff4fa0,0 0 34px #ff4fa0,0 0 60px #b36bff}
+.cdn{position:absolute;left:0;right:0;bottom:8px;text-align:center;font:600 12px Arial;letter-spacing:1.5px;color:#ffd0e6;text-shadow:0 0 8px #000}
+
+body{font-family:"Cormorant Garamond",Georgia,serif;background:#070a1f}
+.screen:nth-of-type(1){--g1:#3b1f78}.screen:nth-of-type(2){--g1:#7a3a10}.screen:nth-of-type(3){--g1:#13407a}.screen:nth-of-type(4){--g1:#7a1f5c}.screen:nth-of-type(5){--g1:#5b2a8a}.screen:nth-of-type(6){--g1:#4a1b7a}
+.first{background:#070a1f}.first .amb,.first.ny .amb{background:radial-gradient(circle at 50% 28%,var(--g1),#070a1f 72%);filter:none;inset:0}
+.bubble{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:clamp(22px,6.2vw,27px);background:#0c1238cc;border:1.5px solid #ffd36b;box-shadow:0 0 22px #ffd36b88,inset 0 0 18px #ffd36b33;text-shadow:0 0 10px #ffd36baa}
+.hero.sc{aspect-ratio:400/240;background:none;border:1.5px solid #ffd36b;box-shadow:0 0 34px #ffd36b88,0 12px 40px #000a;overflow:hidden;position:relative}
+.hero.sc svg,.deco svg{display:block;width:100%;height:100%}
+.cap{font:400 28px/1.25 "Great Vibes",cursive;color:#ffeab8}
+.btn{font:700 16px "Cinzel",serif;letter-spacing:1px;background:linear-gradient(180deg,#ffe49a,#ffb83d);color:#3a2200;border-color:#fff1c4;box-shadow:0 0 24px #ffc54daa,0 8px 22px #0006}
+.btn.dark{background:#0c1238dd;color:#ffe49a;border-color:#ffd36b;font-size:14px}
+.btn.hot{background:linear-gradient(90deg,#ff3d86,#ff7a59);color:#fff;border-color:#ffd0b0}
+.neon{font-family:"Great Vibes",cursive;font-weight:400;font-size:54px;color:#fff4d6;text-shadow:0 0 6px #fff,0 0 16px #ffc54d,0 0 34px #ffc54d,0 0 60px #ff5f9e}
+.cdn{font-family:"Cinzel",serif;color:#ffe49a}
+.lt{background:radial-gradient(circle at 50% 0%,#3a1a6e,#070a1f 78%)}.lt:before{background:none;backdrop-filter:none}
+.paper{background:linear-gradient(170deg,#fffaf0,#ffeccc);color:#5b3410}.paper h2{font:400 40px "Great Vibes",cursive;color:#b8860b}.flo{color:#d9a400}
+.ltxt{font:600 18.5px/1.55 "Cormorant Garamond",Georgia,serif}
+.deco{align-items:stretch}.deco .sc{border-radius:20px;border:1.5px solid #ffd36b;box-shadow:0 0 24px #ffc54d88;overflow:hidden;aspect-ratio:1/1}
+.dots b.on{background:#ffd36b;box-shadow:0 0 10px #ffd36b}
+#start{background:linear-gradient(165deg,#070a1f,#4a1b7a)}#start p{font:400 46px/1.1 "Great Vibes",cursive;color:#ffeab8}
+.tw{animation:tw 2.2s ease-in-out infinite}@keyframes tw{50%{opacity:.25}}
+.bs{transform-box:fill-box;transform-origin:center;animation:bsp 2.6s ease-in-out infinite}@keyframes bsp{0%,100%{transform:scale(.85);opacity:.7}50%{transform:scale(1.08);opacity:1}}
+.fl{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-6px)}}
+</style></head>
+<body><noscript><p style="padding:20px;color:#fff">JavaScript on karo to ye page khulega.</p></noscript><div id="start"><div class="ring">🎆</div><p>Kumkum,<br>ye tumhare liye hai... ❤️</p><small>🔊 Volume on karke tap karo</small><button class="btn" onclick="begin()">Open karo 🎶</button></div><div class="wrap">
+<section class="screen active"><div class="first" style="--img:none;--ar:820/488"><div class="amb"></div><div class="bubble">Hey Kumkum... ❤️<br>Ek saal aur beet gaya, aur har pal mein tum saath thi... ✨</div><div class="stage"><div class="hero sc" data-sc="0"></div><div class="cap">Is saal ki har raat ka chaand, tumhari yaad dilata raha. 🌙</div></div><button class="btn" onclick="next()">Next ➜</button></div></section>
+<section class="screen"><div class="first" style="--img:none;--ar:754/424"><div class="amb"></div><div class="bubble">Ek baat bataun?<br>Is saal ki sabse khoobsurat yaadein tumhare saath ki hain... ❤️</div><div class="stage"><div class="hero sc" data-sc="1"></div><div class="cap">Har khoobsurat pal maine dil ke jar mein sambhaal ke rakha hai. ✨</div></div><button class="btn" onclick="next()">Next ➜</button></div></section>
+<section class="screen"><div class="first" style="--img:none;--ar:794/502"><div class="amb"></div><div class="bubble">Naye saal mein bhi main bas yahi chahta hoon...<br>tumhara saath aur ye pyaar... 🧸❤️</div><div class="stage"><div class="hero sc" data-sc="2"></div><div class="cap">Tumhari ek muskaan, mera sabse bada resolution. 🧸</div></div><button class="btn" onclick="next()">Next ➜</button></div></section>
+<section class="screen"><div class="first" style="--img:none;--ar:824/430"><div class="amb"></div><div class="bubble">Mera naya saal ka resolution:<br>tumhe aur zyada pyaar karna... 💗</div><div class="stage"><div class="hero sc" data-sc="3"></div><div class="cap">Dil ke har panne par bas ek hi naam likha hai — Kumkum. 💌</div></div><button class="btn" onclick="next()">Next ➜</button></div></section>
+<section class="screen"><div class="first" style="--img:none;--ar:758/434"><div class="amb"></div><div class="bubble">Toh ab der kis baat ki...<br>Chalo, naye saal ka surprise kholo 🎁❤️</div><div class="stage"><div class="hero sc" data-sc="4"></div><div class="cap">Naye saal ka sabse khaas tohfa tum ho, aur tumhara saath. 🎁</div></div><button class="btn" onclick="next()">Open Surprise 🎁</button></div></section>
+<section class="screen"><div class="first ny" style="--img:none;--ar:794/592"><div class="amb"></div><div class="stage"><div class="hero fw"><canvas></canvas><div class="neon">Happy<br>New Year<br>Kumkum</div><div class="cdn" id="cdn"></div></div><div class="cap">Naya saal, naye sapne, aur mera har pal tumhare saath. 🎆</div></div><button class="btn dark" onclick="toLetter()">💗 A Love Letter for You 💗<br>⇩</button></div><div class="lt" id="lt"><div class="pw"><div class="bow">🎀</div><div class="paper"><h2>Happy New Year, Kumkum ❤️</h2><div class="flo">❦ ━━━ ♥ ━━━ ❦</div><div class="ltxt"><b>Meri pyaari Kumkum,</b><br>Happy New Year! 🥳💗<br><br>Ye saal tumhare saath guzra, aur har din pehle se zyada khoobsurat laga. Tum meri life ka woh hissa ho jiske aane se har cheez aur bhi special lagne lagi.<br><br>Naye saal mein meri bas ek hi dua hai: tum hamesha khush raho, tumhare saare sapne poore hon, aur main har kadam par tumhare saath rahoon. Kaash main aaj tumhare saath hota, tumhe hug karta aur saal ke is aakhri pal ko aur bhi special banata.<br><br><b>I love you so much, Kumkum. ❤️</b><br>Tum meri favourite person ho, aaj bhi, naye saal mein bhi, aur har din.<br><br><i>P.S. Jab 12 baje ghadi badle, toh ek baar aankhein band karke meri dua yaad karna. 💕</i><br><br>— Tumhara ❤️</div></div><div class="env">💌</div></div>
+<div class="deco"><div class="sc" data-sc="d1"></div><div class="sc" data-sc="d2"></div></div><button class="btn hot" onclick="restart()">Forever Together 💗</button></div></section>
+</div>
+<script>
+let index=0,ctx=null,timer=null,started=false,audioEl=null;
+// Har screen ka song yahan daalo (data:audio/mpeg;base64,... ya file ka naam). Khaali ho to melody bajegi.
+const SONGS=["0.mp3","1.mp3","2.mp3","3.mp3","4.mp3","5.mp3"];
+const MAP=[0,1,2,3,4,5];let cur=-1;
+const patterns=[
+[392,440,494,523,494,440,392,330],[330,392,440,494,440,392,349,330],
+[440,494,523,587,523,494,440,392],[392,494,587,523,494,440,392,349],
+[330,392,494,587,523,494,392,330],[392,494,587,659,587,523,494,392]
+];
+function note(freq,when,dur,vol=.045){let o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.value=freq;o.connect(g);g.connect(ctx.destination);g.gain.setValueAtTime(0,when);g.gain.linearRampToValueAtTime(vol,when+.08);g.gain.exponentialRampToValueAtTime(.001,when+dur);o.start(when);o.stop(when+dur+.02)}
+function playTrack(n){if(!ctx)return; if(timer)clearInterval(timer);
+let m=MAP[n];if(m===cur&&audioEl){if(audioEl.paused)audioEl.play().catch(()=>{});return}
+if(audioEl){audioEl.pause();audioEl=null}cur=m;
+if(SONGS[m]){audioEl=new Audio(SONGS[m]);audioEl.loop=true;audioEl.play().catch(()=>{});return}let step=0;function phrase(){let now=ctx.currentTime;let p=patterns[n];for(let j=0;j<4;j++){let f=p[(step+j)%p.length];note(f,now+j*.48,.65,.035);note(f/2,now+j*.48,.8,.018)}step=(step+4)%p.length}phrase();timer=setInterval(phrase,1950)}
+function startMusic(){if(started)return;started=true;ctx=new(window.AudioContext||window.webkitAudioContext)();playTrack(index)}
+function show(){document.body.classList.remove("paused");if(window.dots)dots();document.querySelectorAll('.screen').forEach((s,i)=>s.classList.toggle('active',i===index));if(ctx)playTrack(index);petals();if(index===5){setTimeout(petals,700);setTimeout(petals,1500)}window.scrollTo(0,0)}
+function begin(){document.getElementById("start").style.display="none";startMusic();petals()}
+function next(){if(!started)startMusic();else if(ctx.state==='suspended')ctx.resume();index=Math.min(index+1,5);show()}
+function restart(){index=0;show()}
+function petals(){for(let i=0;i<13;i++){let p=document.createElement('div');p.className='petal';p.textContent=['✨','🎆','🥂','🎉','⭐'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.animationDuration=(4+Math.random()*5)+'s';p.style.fontSize=(16+Math.random()*17)+'px';document.body.appendChild(p);setTimeout(()=>p.remove(),9500)}}
+petals();
+
+(function(){let d=document.createElement('div');d.className='dots';for(let i=0;i<6;i++)d.appendChild(document.createElement('b'));document.body.appendChild(d);
+window.dots=()=>[...d.children].forEach((b,i)=>b.classList.toggle('on',i===index));dots();
+for(let i=0;i<12;i++){let h=document.createElement('div');h.className='bg';h.textContent=['✨','🎆','🥂','🎉'][i%4];h.style.left=(i*8.5)+'vw';h.style.fontSize=(14+i%4*6)+'px';h.style.animationDuration=(12+i%5*3)+'s';h.style.animationDelay=(-i*2)+'s';document.body.appendChild(h)}})();
+function setPlay(on){document.body.classList.toggle('paused',!on);if(audioEl){on?audioEl.play().catch(()=>{}):audioEl.pause()}if(ctx){on?ctx.resume():ctx.suspend()}}
+function toLetter(){document.getElementById('lt').scrollIntoView({behavior:'smooth'})}
+(function(){const c=document.querySelector('.fw canvas'),x=c.getContext('2d');let P=[],W=0,H=0;
+function boom(){let cx=Math.random()*W,cy=Math.random()*H*.65,h=Math.random()*360;for(let i=0;i<46;i++){let a=i/46*6.283,v=1+Math.random()*2.2;P.push({x:cx,y:cy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,h})}}
+function loop(){if(c.offsetParent){if(c.width!==c.offsetWidth||!W){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight}x.fillStyle='rgba(10,6,32,.22)';x.fillRect(0,0,W,H);if(Math.random()<.05)boom();P=P.filter(p=>p.l>0);P.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.vx*=.985;p.l-=.012;x.fillStyle='hsla('+p.h+',100%,65%,'+p.l+')';x.fillRect(p.x,p.y,2.2,2.2)})}requestAnimationFrame(loop)}loop();
+const el=document.getElementById('cdn');function tick(){let d=new Date(2027,0,1)-new Date();if(d<=0){el.textContent='🎆 HAPPY NEW YEAR 2027 🎆';return}let p=n=>String(n).padStart(2,'0');let h=Math.floor(d/3600000),m=Math.floor(d%3600000/60000),sc=Math.floor(d%60000/1000);el.textContent='NAYE SAAL MEIN '+p(h)+':'+p(m)+':'+p(sc)+' BAAKI'}tick();setInterval(tick,1000)})();
+
+(function(){
+let sd=7;const R=()=>(sd=(sd*9301+49297)%233280)/233280;
+const D='<defs><linearGradient id="nb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050822"/><stop offset="1" stop-color="#2a1260"/></linearGradient><linearGradient id="gd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b0"/><stop offset="1" stop-color="#e09a1a"/></linearGradient><filter id="gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>';
+const S=(i,w=400,h=240)=>`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="xMidYMid slice">${D}${i}</svg>`;
+const stars=n=>{let o='';for(let i=0;i<n;i++){o+=`<circle class="tw" cx="${R()*400}" cy="${R()*150}" r="${.5+R()*1.4}" fill="#fff" style="animation-delay:${R()*2}s"/>`}return o};
+const burst=(cx,cy,r,c,n=20)=>{let o='<g class="bs" filter="url(#gl)" stroke="'+c+'" stroke-width="2" stroke-linecap="round">';for(let i=0;i<n;i++){let a=i/n*6.283;o+=`<line x1="${cx+Math.cos(a)*r*.35}" y1="${cy+Math.sin(a)*r*.35}" x2="${cx+Math.cos(a)*r}" y2="${cy+Math.sin(a)*r}"/><circle cx="${cx+Math.cos(a)*r*1.12}" cy="${cy+Math.sin(a)*r*1.12}" r="2" fill="${c}" stroke="none"/>`}return o+'</g>'};
+const conf=n=>{let o='',c=['#ffd36b','#ff5f9e','#6bd4ff','#b36bff','#fff'];for(let i=0;i<n;i++)o+=`<rect x="${R()*400}" y="${R()*240}" width="5" height="9" fill="${c[i%5]}" transform="rotate(${R()*180} 200 120)" opacity=".85"/>`;return o};
+const sc={};
+// 1 skyline + fireworks
+{let b='';let x=0;while(x<400){let w=18+R()*26,h=40+R()*60;b+=`<rect x="${x}" y="${240-h}" width="${w}" height="${h}" fill="#0a0d2a"/>`;for(let wy=240-h+8;wy<236;wy+=12)for(let wx=x+4;wx<x+w-6;wx+=9)if(R()>.55)b+=`<rect x="${wx}" y="${wy}" width="3.5" height="5" fill="#ffd36b" opacity=".85"/>`;x+=w+3}
+sc[0]=S(`<rect width="400" height="240" fill="url(#nb)"/>${stars(60)}${burst(110,75,52,'#ffd36b')}${burst(260,60,60,'#ff5f9e',24)}${burst(345,110,38,'#6bd4ff',16)}<circle cx="60" cy="40" r="16" fill="#fff6d8" filter="url(#gl)"/>${b}`)}
+// 2 champagne
+{let g=(x,rot)=>`<g transform="translate(${x} 70) rotate(${rot})"><path d="M-22 0 L22 0 L15 82 Q0 100 -15 82 Z" fill="#ffffff22" stroke="#ffe9b0" stroke-width="2.5"/><path d="M-19 22 L19 22 L14 82 Q0 96 -14 82 Z" fill="#ffc94d" opacity=".85"/><rect x="-2.5" y="96" width="5" height="52" fill="#ffe9b0"/><ellipse cx="0" cy="150" rx="26" ry="6" fill="#ffe9b0"/></g>`;
+let bub='';for(let i=0;i<22;i++)bub+=`<circle class="fl" cx="${150+R()*100}" cy="${30+R()*130}" r="${1.5+R()*3}" fill="#fff6d0" opacity=".7" style="animation-delay:${R()*3}s"/>`;
+sc[1]=S(`<rect width="400" height="240" fill="url(#nb)"/>${stars(40)}${conf(40)}${burst(200,52,40,'#ffd36b',18)}${g(160,16)}${g(240,-16)}${bub}<ellipse cx="200" cy="228" rx="150" ry="12" fill="#000" opacity=".35"/>`)}
+// 3 clock
+{let t='';for(let i=0;i<12;i++){let a=i/12*6.283;t+=`<line x1="${200+Math.cos(a)*74}" y1="${120+Math.sin(a)*74}" x2="${200+Math.cos(a)*86}" y2="${120+Math.sin(a)*86}" stroke="#ffd36b" stroke-width="${i%3?2:4}"/>`}
+sc[2]=S(`<rect width="400" height="240" fill="url(#nb)"/>${stars(50)}${burst(70,60,36,'#ff5f9e',16)}${burst(340,70,40,'#6bd4ff',18)}<g filter="url(#gl)"><circle cx="200" cy="120" r="100" fill="#0c1238" stroke="url(#gd)" stroke-width="8"/>${t}<line x1="200" y1="120" x2="200" y2="52" stroke="#fff" stroke-width="4" stroke-linecap="round"/><line x1="200" y1="120" x2="200" y2="74" stroke="#ffd36b" stroke-width="6" stroke-linecap="round"/><circle cx="200" cy="120" r="6" fill="#ff5f9e"/></g><text x="200" y="168" text-anchor="middle" font-family="Cinzel,serif" font-size="15" fill="#ffe49a" letter-spacing="3">12:00</text>${conf(30)}`)}
+// 4 neon heart 2027
+sc[3]=S(`<rect width="400" height="240" fill="url(#nb)"/>${stars(45)}${burst(60,170,34,'#ffd36b',16)}${burst(345,60,38,'#6bd4ff',18)}<path d="M200 205 C60 120 100 30 160 50 C185 58 196 80 200 92 C204 80 215 58 240 50 C300 30 340 120 200 205Z" fill="none" stroke="#ff5f9e" stroke-width="5" filter="url(#gl)" class="bs"/><path d="M200 190 C80 120 112 46 160 62 C184 70 196 92 200 102 C204 92 216 70 240 62 C288 46 320 120 200 190Z" fill="#ff5f9e22"/><text x="200" y="128" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="44" fill="#fff4d6" filter="url(#gl)">2027</text><text x="200" y="158" text-anchor="middle" font-family="Great Vibes,cursive" font-size="28" fill="#ffd36b">Kumkum + Me</text>`)
+// 5 gift
+{let bal=(x,c)=>`<g class="fl"><ellipse cx="${x}" cy="60" rx="22" ry="28" fill="${c}"/><path d="M${x} 88 Q${x+6} 120 ${x-2} 150" stroke="#fff8" fill="none"/></g>`;
+sc[4]=S(`<rect width="400" height="240" fill="url(#nb)"/>${stars(40)}${conf(60)}${bal(60,'#ffd36b')}${bal(95,'#ff5f9e')}${bal(340,'#6bd4ff')}${bal(305,'#b36bff')}<rect x="140" y="110" width="120" height="90" rx="6" fill="#ff3d86"/><rect x="132" y="92" width="136" height="28" rx="6" fill="#ff5f9e"/><rect x="190" y="92" width="20" height="108" fill="url(#gd)"/><path d="M200 92 C160 40 120 70 200 92 C280 70 240 40 200 92Z" fill="url(#gd)" filter="url(#gl)"/><circle cx="200" cy="92" r="9" fill="#ffe49a"/><ellipse cx="200" cy="206" rx="90" ry="9" fill="#000" opacity=".35"/>${burst(200,40,30,'#ffd36b',14)}`)}
+sc.d1=S(`<rect width="200" height="200" fill="url(#nb)"/>${stars(25)}${burst(100,100,60,'#ffd36b',22)}<text x="100" y="112" text-anchor="middle" font-family="Cinzel,serif" font-weight="700" font-size="40" fill="#fff4d6" filter="url(#gl)">2027</text><text x="100" y="140" text-anchor="middle" font-family="Great Vibes,cursive" font-size="22" fill="#ffd36b">Happy New Year</text>`,200,200);
+sc.d2=S(`<rect width="200" height="200" fill="url(#nb)"/>${stars(25)}<path d="M100 170 C20 115 40 45 78 58 C92 63 98 75 100 82 C102 75 108 63 122 58 C160 45 180 115 100 170Z" fill="none" stroke="#ff5f9e" stroke-width="4" filter="url(#gl)" stroke-dasharray="6 5"/><text x="100" y="98" text-anchor="middle" font-family="Great Vibes,cursive" font-size="25" fill="#fff4d6">Stay Happy...</text><text x="100" y="124" text-anchor="middle" font-family="Great Vibes,cursive" font-size="25" fill="#ffd36b">Always...</text>`,200,200);
+document.querySelectorAll('.sc').forEach(e=>e.innerHTML=sc[e.dataset.sc]);
+})();
+</script>
+</body></html>
